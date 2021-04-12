@@ -17,7 +17,7 @@ server {
         index index.html;
 
         ssl_certificate /etc/letsencrypt/live/SUB.DOMAIN.TLD/fullchain.pem;
-        ssl_certificate_key /etc/letsencrypt/live/srv.ltheinrich.de/privkey.pem;
+        ssl_certificate_key /etc/letsencrypt/live/SUB.DOMAIN.TLD/privkey.pem;
 
         add_header Cache-Control no-cache;
         expires -1;
